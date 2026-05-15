@@ -1,16 +1,47 @@
-# React + Vite
+# TWF Universe
+A cinematic frontend experience for the fictional global wrestling company:
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+## Titanium Wrestling Federation (TWF)
+TWF is an original wrestling universe built around:
+- global brands
+- premium storytelling
+- cinematic presentation
+- original championships
+- immersive visual identity
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+# Tech Stack
+- React
+- Vite
+- Tailwind CSS v4
+- Framer Motion
+- Lucide React
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+# Features
+- Fully responsive design
+- Cinematic UI/UX
+- Premium wrestling branding
+- Smooth animations
+- Modular architecture
+- Scalable frontend structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+# Project Structure
+```bash
+src/
+ ├── assets/
+ ├── components/
+ ├── data/
+ ├── sections/
+ └── styles/
+```
+
+
+# Current Status
+🚧 In active development
+
+
+# Vision
+TWF is designed as a modern wrestling entertainment universe inspired by the presentation quality of AAA gaming, premium sports broadcasting and cinematic wrestling storytelling.
